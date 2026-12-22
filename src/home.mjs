@@ -1,18 +1,18 @@
 // The Home page. Used by build.mjs.
 // Idea: the page itself is only ink and white. Every colour on it belongs to a client's site.
-const floor = ['zl-entertainment', 'gebal-group', 'ufc-gym-australia', 'sync-health', 'padel-kult', 'mr-flow-plumbing', 'clarence-house', 'rateseeker', 'hero-plumbing', 'atelier', 'sammys-catering', 'soma', 'melton-plumbing', 'awan-buyers-agency', 'house-down-under', 'test-tag-shop', 'dc-smoke', 'spa-dental', 'kuku', 'benefit-allied-health', 'house-of-perfumes', 'football-kult', 'jg-vertical', 'ambassador'];
+const floor = ['gebal-group', 'zl-entertainment', 'ambassador', 'ufc-gym-australia', 'padel-kult', 'sync-health', 'clarence-house', 'house-of-perfumes', 'rateseeker', 'passant-aldeeb', 'hero-plumbing', 'atelier', 'football-kult', 'soma', 'mr-flow-plumbing', 'awan-buyers-agency', 'sammys-catering', 'house-down-under', 'test-tag-shop', 'dc-smoke', 'spa-dental', 'melton-plumbing', 'benefit-allied-health', 'jg-vertical'];
 
-// slug, tone (a colour pair in home.css), what the project is, said to a client
+// slug, tone (a colour pair in home.css), what the project is, said to a client, his part (default: `part` in projects.mjs)
 export const stages = [
+  ['ambassador', 'orange', 'An English school in Dubai. One page that leads to WhatsApp.'],
+  ['passant-aldeeb', 'cobalt', 'A brand strategist for companies in the Gulf. One page, one free session to book.'],
+  ['gebal-group', 'rust', 'Playgrounds, parks and outdoor spaces across the GCC.', 'WordPress site I’ve worked on'],
   ['spa-dental', 'gold', 'A dental clinic in Sydney, shown like a gallery.'],
   ['ufc-gym-australia', 'red', 'Five gyms, each with its own site, and one page to find yours.'],
   ['sync-health', 'sand', 'A medical centre with every service in one calm place.'],
-  ['hero-plumbing', 'blue', 'A busy plumbing company, relaunched with all its old addresses working.'],
-  ['ambassador', 'orange', 'An English school in Dubai. One page that leads to WhatsApp.'],
-  ['mr-flow-plumbing', 'green', 'A crocodile with a wrench, now easy for the team to edit.'],
 ];
 
-const names = ['zl-entertainment', 'gebal-group', 'sammys-catering', 'padel-kult', 'rateseeker', 'house-of-perfumes', 'benefit-allied-health', 'clarence-house', 'awan-buyers-agency', 'test-tag-shop', 'melton-plumbing', 'betterkabugao'];
+const names = ['house-of-perfumes', 'padel-kult', 'football-kult', 'zl-entertainment', 'hero-plumbing', 'sammys-catering', 'mr-flow-plumbing', 'rateseeker', 'benefit-allied-health', 'clarence-house', 'awan-buyers-agency', 'betterkabugao'];
 
 export default function home({ r, by, img, esc, total, WA }) {
   const words = s => s.split(' ').map(w => `<span>${w}</span>`).join(' ');
@@ -33,10 +33,10 @@ export default function home({ r, by, img, esc, total, WA }) {
   </section>
 
   <div class="stages" id="work">
-    ${stages.map(([slug, tone, text]) => { const p = by(slug), href = p.page ? `${r}work/${slug}/` : p.url; return `<section class="stage ${tone}" aria-labelledby="s-${slug}">
+    ${stages.map(([slug, tone, text, role]) => { const p = by(slug), href = p.page ? `${r}work/${slug}/` : p.url; return `<section class="stage ${tone}" aria-labelledby="s-${slug}">
       <div class="stage-in">
         <h2 id="s-${slug}">${esc(p.name)}</h2>
-        <div class="stage-text"><p>${esc(text)}</p><p class="role">${esc(p.part)}</p><a class="btn" href="${href}">${p.page ? 'See the project' : 'Visit the site'}</a></div>
+        <div class="stage-text"><p>${esc(text)}</p><p class="role">${esc(role ?? p.part)}</p><a class="btn" href="${href}">${p.page ? 'See the project' : 'Visit the site'}</a></div>
         <div class="shots" aria-hidden="true">
           <span class="wide">${img(r, slug, 'home', '(min-width: 60rem) 62vw, 92vw', '')}</span>
           <span class="tall">${img(r, slug, 'phone', '(min-width: 60rem) 15vw, 28vw', '')}</span>

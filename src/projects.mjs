@@ -2,12 +2,14 @@
 // page: true makes a project page (needs title, text, part, built, seo, did). No url: the card has no link.
 // wide: true shows a landing page as a desktop shot in the second row of its group.
 // shows: what the main shots show when it is not the home page.
+// also: the slug of a landing page for the same client, shown on the project page.
 // Screenshots: <slug>-home, <slug>-phone and (when `inner` is set) <slug>-inner, made by src/images.py.
 import { more } from './more.mjs';
 
 export const groups = [
+  { id: 'gulf', title: 'UAE and the Gulf', lead: 'Sites I’ve built or worked on for clients in Dubai, the rest of the UAE and the GCC.' },
   { id: 'websites', title: 'Websites', lead: 'Agency projects, and I’m the developer. The design team draws them, I build them. Open a project to see my exact part.' },
-  { id: 'landing', title: 'Landing pages', lead: 'Agency pages too, with me as the developer. Most visitors open them on a phone, so the first eight are shown on one.', shot: 'phone' },
+  { id: 'landing', title: 'Landing pages', lead: 'Agency pages too, with me as the developer. Most visitors open them on a phone, so the first six are shown on one.', shot: 'phone' },
   { id: 'updates', title: 'Updates and support', lead: 'These sites were already running. I added or rebuilt the pages you see here.' },
   { id: 'mixed', title: 'More websites I’ve worked on', lead: 'A mix of builds, redesigns, edits and maintenance, in WordPress, Shopify, Next.js and more.' },
   { id: 'edits', title: 'Edits', lead: 'Sites built by others, where I made the changes.' },
@@ -27,7 +29,7 @@ export const projects = [
     title: 'Every medical service in one calm place', line: 'Medical precinct in Sydney. WordPress.', part: 'The WordPress build', built: 'WordPress with a custom theme, Tailwind CSS',
     text: 'A healthcare precinct in Alexandria, from urgent care and imaging to GPs and specialists. Each service has its own page.',
     did: ['Built an appointment request form in five steps that adapts to the service chosen.', 'Built an opening-hours panel that shows whether the centre is open right now.', 'Built an articles area that visitors browse by health topic.', 'Put the address in one settings page, so the team changes it once for every page.'] },
-  { slug: 'ufc-gym-australia', name: 'UFC Gym Australia', group: 'websites', page: true, inner: 'the George Street club’s own site', url: 'https://www.ufcgym.com.au/', seo: 'five gym websites and a club finder',
+  { slug: 'ufc-gym-australia', name: 'UFC Gym Australia', group: 'websites', page: true, inner: 'the George Street club’s own site', also: 'ufc-offer', url: 'https://www.ufcgym.com.au/', seo: 'five gym websites and a club finder',
     title: 'Five clubs, five sites, one front door', line: 'Five gyms and a club finder. WordPress.', part: 'WordPress build of all five club sites and the directory', built: 'WordPress, ACF PRO, Tailwind CSS',
     text: 'Visitors pick their club on the first screen. Each club then has its own site, with classes, memberships and a free tour.',
     did: ['Turned two designs into six WordPress sites: five clubs and one directory.', 'Rebuilt the club finder, which sorts the gyms by distance from the visitor.', 'Connected live class timetables on four club sites, with booking inside them.', 'Added an offers banner that the team can edit and visitors can pause.'] },
@@ -70,14 +72,15 @@ export const projects = [
   { slug: 'abril', name: 'Abril Building Solutions', group: 'websites', url: 'https://abril.com.au/', line: 'Building and restoration. Custom WordPress site.' },
   { slug: 'enviro-surface', name: 'Enviro Surface Solutions', group: 'websites', url: 'https://www.envirosurfacesolutions.com.au/', line: 'Artificial grass and soft surfaces. Rebuilt from ASP.NET in WordPress.' },
 
-  { slug: 'ambassador', name: 'Ambassador Institute', group: 'landing', url: 'https://ambassadorinstitute.ae/', line: 'English courses in Dubai. I built this landing page, with WhatsApp enquiries.', part: 'I built the landing page' },
-  { slug: 'passant-aldeeb', name: 'Passant Aldeeb', group: 'landing', url: 'https://passant-aldeeb.com/', line: 'Brand strategist for companies in the Gulf.' },
+  { slug: 'ambassador', name: 'Ambassador Institute', group: 'gulf', url: 'https://ambassadorinstitute.ae/', line: 'English courses in Dubai. I built this landing page, with WhatsApp enquiries.', part: 'I built the landing page' },
+  { slug: 'passant-aldeeb', name: 'Passant Aldeeb', group: 'gulf', url: 'https://www.passant-aldeeb.com/', line: 'Brand strategist for companies in the Gulf. Landing page.', part: 'Landing page development' },
   { slug: 'nurtured', name: 'Nurtured Education & Care', group: 'landing', url: 'https://nurturededucationandcare.com.au/enrol-today/', line: 'Enrolment page for a childcare centre.' },
   { slug: 'ibh-painting', name: 'IBH Painting', group: 'landing', url: 'https://ibhpainting.com.au/', line: 'Painters in Sydney, with the quote form up front.' },
   { slug: 'plumbsaver', name: 'Plumbsaver', group: 'landing', url: 'https://plumbsaver.com.au/', line: 'Waitlist page for a trade app. Built in WordPress from the finished design.' },
   { slug: 'double-bay-plumber', name: 'Double Bay Plumber', group: 'landing', url: 'https://localdoublebayplumber.com.au/', line: 'Rebuilt one to one from a new design. PHP and Tailwind CSS.' },
   { slug: 'hycool-electrical', name: 'Hycool Electrical', group: 'landing', url: 'https://hycoolelectrical.com.au/', line: 'Page for Sydney electricians, with a light and a dark mode. PHP and Tailwind CSS.' },
   { slug: 'jc-care', name: 'JC Care', group: 'landing', line: 'Behavioural therapy page, made for an ad campaign only, so there is no link here.' },
+  { slug: 'ufc-offer', name: 'UFC Gym: $4 for 4 weeks', group: 'landing', wide: true, url: 'https://ufcgym.sydney/', line: 'Membership offer page. I built it from the Figma design, in PHP and Tailwind CSS.' },
   { slug: 'atelier', name: 'Atelier Interiors', group: 'landing', wide: true, url: 'https://atelierinterior.com.au/', line: 'Commercial fitouts and shopfitting.' },
   { slug: 'sdegroup', name: 'Sydney’s Deceased Estate Group', group: 'landing', wide: true, url: 'https://sdegroup.com.au/', line: 'Estate clearance for families.' },
   { slug: 'nexus', name: 'Nexus Psychology Services', group: 'landing', wide: true, url: 'https://nexuspsychologyservices.com.au/', line: 'Psychological assessments for legal cases.' },

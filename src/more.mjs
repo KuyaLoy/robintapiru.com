@@ -1,13 +1,17 @@
 // Sites Robin has worked on that have no project page. Each line: address | name | type of site | extra.
+// gulf: clients in the UAE and the Gulf, shown first on the Work page.
 // mixed: a mix of builds, redesigns, edits and maintenance. No label on a single site unless our records back it.
 // edits: he only made changes. extra = the screenshot slug; no extra puts the site in the text list.
 const read = (group, s) => s.trim().split('\n').map(l => { const [h, name, line, slug] = l.split('|').map(x => x.trim()); return { group, url: `https://${h}/`, name, line, slug }; });
 
 export const more = [
-...read('mixed', `
-gebalgroup.com | Gebal Group | Playgrounds and outdoor spaces across the GCC. | gebal-group
+...read('gulf', `
+gebalgroup.com | Gebal Group | Playgrounds and outdoor spaces across the GCC. WordPress. | gebal-group
 houseofperfumes.com | House of Perfumes | Perfume shop in the UAE. Shopify. | house-of-perfumes
 padelkultstore.com | Padel Kult | Padel shop in Dubai. Shopify. | padel-kult
+footballkult.com | Football Kult | Football shirt shop in Dubai. Edits. | football-kult
+`),
+...read('mixed', `
 somacollection.com.au | SOMA Collection | Private gym in central Sydney. | soma
 clarencehouse.com.au | Clarence House | Wedding and event venues in Sydney. | clarence-house
 pierrehaddad.com | Pierre Haddad | Hair salon and shop in Sydney. Shopify. | pierre-haddad
@@ -60,10 +64,8 @@ solarbatterygroup.com.au | Solar Battery Group | Home batteries
 spadentalryde.com.au | Spa Dental Ryde | Dental clinic
 swiftaircon.com.au | Swift Air Conditioning | Air conditioning
 sydneypodiatricsurgery.com.au | Sydney Podiatric Surgery | Foot and ankle clinic
-ufcgym.sydney | UFC Gym offer page | Gym landing page
 `),
 ...read('edits', `
-footballkult.com | Football Kult | Football shirt shop in Dubai. | football-kult
 www.thepianoshop.com.au | Boyds The Piano Shop | Piano shop. | piano-shop
 oak-tree.com.au | Oak Tree | Early learning centres. | oak-tree
 www.allwoodstairs.com.au | Allwood Stairs | Custom timber staircases. | allwood-stairs

@@ -111,10 +111,10 @@ page({
 });
 
 // ---------- Work index
-const COLS = { websites: 'two', updates: 'two' };
+const COLS = { gulf: 'two', websites: 'two', updates: 'two' };
 const cards = (r, l, shot, cols) => l.length ? `
     <ul class="cards ${cols}">
-      ${l.map(p => card(r, p, shot, { two: '(min-width: 40rem) 46vw, 92vw', three: '(min-width: 60rem) 31vw, (min-width: 40rem) 46vw, 92vw', phones: '(min-width: 40rem) 22vw, 45vw' }[cols])).join('\n      ')}
+      ${l.map(p => card(r, p, shot, { two: '(min-width: 40rem) 46vw, 92vw', three: '(min-width: 60rem) 31vw, (min-width: 40rem) 46vw, 92vw', phones: '(min-width: 60rem) 15vw, (min-width: 40rem) 30vw, 45vw' }[cols])).join('\n      ')}
     </ul>` : '';
 const names = l => l.length ? `
     <ul class="names">
@@ -142,6 +142,7 @@ ${groups.map((g, i) => { const l = projects.filter(p => p.group === g.id), shot 
 const TONES = { 'spa-dental': 'gold', 'zl-entertainment': 'bronze', 'sync-health': 'sand', 'ufc-gym-australia': 'red', rateseeker: 'forest', 'benefit-allied-health': 'rose', 'hero-plumbing': 'blue', 'awan-buyers-agency': 'copper', 'mr-flow-plumbing': 'green', 'melton-plumbing': 'comic', 'test-tag-shop': 'steel', 'sps-plumbers': 'teal', 'sammys-catering': 'wine', betterkabugao: 'navy' };
 const own = projects.filter(p => p.page);
 own.forEach((p, i) => {
+  const also = p.also && by(p.also);
   const next = own[(i + 1) % own.length], shows = p.shows ?? 'the home page', tone = TONES[p.slug];
   if (!tone) throw new Error(`No colour for "${p.slug}": add it to TONES`);
   page({
@@ -174,7 +175,12 @@ own.forEach((p, i) => {
       <ul class="did">${p.did.map(d => `<li>${esc(d)}</li>`).join('')}</ul>
     </section>
     ${p.inner ? `
-    <figure class="inside">${img(r, p.slug, 'inner', '92vw', `${p.name}, ${p.inner}.`)}<figcaption>${esc(cap(p.inner))}.</figcaption></figure>` : ''}
+    <figure class="inside">${img(r, p.slug, 'inner', '92vw', `${p.name}, ${p.inner}.`)}<figcaption>${esc(cap(p.inner))}.</figcaption></figure>` : ''}${also ? `
+    <section class="also" aria-labelledby="also-title">
+      <div class="group-head"><h2 id="also-title">The landing page</h2><p>${esc(also.line)}</p></div>
+      <a href="${also.url}">${img(r, also.slug, 'home', '92vw', `${also.name}, on a desktop screen.`)}</a>
+      <a class="btn" href="${also.url}">Visit the offer page</a>
+    </section>` : ''}
   </article>
 
   <nav aria-label="More projects"><a class="next ${TONES[next.slug]}" href="${r}work/${next.slug}/"><span>Next project</span><strong>${esc(next.name)}</strong><span>${esc(next.line)}</span></a></nav>`,
