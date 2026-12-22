@@ -36,7 +36,7 @@ export default function home({ r, by, img, esc, total, WA }) {
     ${stages.map(([slug, tone, text]) => { const p = by(slug), href = p.page ? `${r}work/${slug}/` : p.url; return `<section class="stage ${tone}" aria-labelledby="s-${slug}">
       <div class="stage-in">
         <h2 id="s-${slug}">${esc(p.name)}</h2>
-        <div class="stage-text"><p>${esc(text)}</p><p class="role">${esc(p.part ?? 'Landing page development')}</p><a class="btn" href="${href}">${p.page ? 'See the project' : 'Visit the site'}</a></div>
+        <div class="stage-text"><p>${esc(text)}</p><p class="role">${esc(p.part)}</p><a class="btn" href="${href}">${p.page ? 'See the project' : 'Visit the site'}</a></div>
         <div class="shots" aria-hidden="true">
           <span class="wide">${img(r, slug, 'home', '(min-width: 60rem) 62vw, 92vw', '')}</span>
           <span class="tall">${img(r, slug, 'phone', '(min-width: 60rem) 15vw, 28vw', '')}</span>

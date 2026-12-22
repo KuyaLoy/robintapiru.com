@@ -70,7 +70,7 @@ export const projects = [
   { slug: 'abril', name: 'Abril Building Solutions', group: 'websites', url: 'https://abril.com.au/', line: 'Building and restoration. Custom WordPress site.' },
   { slug: 'enviro-surface', name: 'Enviro Surface Solutions', group: 'websites', url: 'https://www.envirosurfacesolutions.com.au/', line: 'Artificial grass and soft surfaces. Rebuilt from ASP.NET in WordPress.' },
 
-  { slug: 'ambassador', name: 'Ambassador Institute', group: 'landing', url: 'https://ambassadorinstitute.ae/', line: 'English courses in Dubai. Landing page with WhatsApp enquiries.' },
+  { slug: 'ambassador', name: 'Ambassador Institute', group: 'landing', url: 'https://ambassadorinstitute.ae/', line: 'English courses in Dubai. I built this landing page, with WhatsApp enquiries.', part: 'I built the landing page' },
   { slug: 'passant-aldeeb', name: 'Passant Aldeeb', group: 'landing', url: 'https://passant-aldeeb.com/', line: 'Brand strategist for companies in the Gulf.' },
   { slug: 'nurtured', name: 'Nurtured Education & Care', group: 'landing', url: 'https://nurturededucationandcare.com.au/enrol-today/', line: 'Enrolment page for a childcare centre.' },
   { slug: 'ibh-painting', name: 'IBH Painting', group: 'landing', url: 'https://ibhpainting.com.au/', line: 'Painters in Sydney, with the quote form up front.' },
