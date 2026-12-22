@@ -105,9 +105,9 @@ function card(root, p, shot, sizes) {
 page({
   url: '', script: 'home.js',
   title: 'Robin Tapiru, web developer in Dubai: WordPress, Next.js, landing pages',
-  desc: `Robin Tapiru is a senior web developer in Dubai. See ${projects.length} sites, built, redesigned or looked after in WordPress, Next.js and Shopify, and ask for a quote.`,
+  desc: `Robin Tapiru is a senior web developer in Dubai. See over a hundred websites, built, redesigned or looked after in WordPress, Next.js and Shopify, and ask for a quote.`,
   ld: { '@context': 'https://schema.org', '@type': 'Person', name: 'Robin Tapiru', jobTitle: 'Senior Website Developer', url: SITE, email: 'robintapiru0894@gmail.com', telephone: '+971565944497', address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' }, sameAs: ['https://github.com/KuyaLoy', 'https://www.linkedin.com/in/mynameisloloy/'] },
-  main: r => homePage({ r, by, img, esc, total: projects.length, WA }),
+  main: r => homePage({ r, by, img, esc, WA }),
 });
 
 // ---------- Work index
@@ -123,11 +123,11 @@ const names = l => l.length ? `
 page({
   url: 'work/', active: 'work',
   title: 'Work: websites, landing pages and shops | Robin Tapiru',
-  desc: `${projects.length} websites, landing pages and shops that web developer Robin Tapiru built or worked on: clinics, gyms, caterers, trades and online shops.`,
+  desc: 'Over a hundred websites, landing pages and shops that web developer Robin Tapiru built or worked on: clinics, gyms, caterers, trades and online shops.',
   main: r => `
   <section class="head split">
     <h1 class="huge">Work</h1>
-    <p>${projects.length} websites, landing pages and shops I’ve built or worked on.</p>
+    <p>Over a hundred websites, landing pages and shops I’ve built or worked on.</p>
     <ul class="jump">${groups.map(g => `<li><a href="#${g.id}">${esc(g.title)}</a></li>`).join('')}</ul>
   </section>
 ${groups.map((g, i) => { const l = projects.filter(p => p.group === g.id), shot = l.filter(p => p.slug); return `

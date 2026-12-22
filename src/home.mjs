@@ -14,14 +14,14 @@ export const stages = [
 
 const names = ['house-of-perfumes', 'padel-kult', 'football-kult', 'zl-entertainment', 'hero-plumbing', 'sammys-catering', 'mr-flow-plumbing', 'rateseeker', 'benefit-allied-health', 'clarence-house', 'awan-buyers-agency', 'betterkabugao'];
 
-export default function home({ r, by, img, esc, total, WA }) {
+export default function home({ r, by, img, esc, WA }) {
   const words = s => s.split(' ').map(w => `<span>${w}</span>`).join(' ');
   const tiles = floor.map(s => `<img src="${r}img/wall/${s}.webp" width="560" height="319" alt="" decoding="async">`).join('');
   return `
   <section class="hero" aria-labelledby="h">
     <h1 id="h">I build websites.</h1>
     <div class="intro">
-      <p>I’m Robin Tapiru, a senior web developer in Dubai. ${total} sites so far: built, redesigned or looked after.</p>
+      <p>I’m Robin Tapiru, a senior web developer in Dubai. Over a hundred websites so far: built, redesigned or looked after.</p>
       <div class="acts"><a class="btn solid" href="${WA}">WhatsApp me</a><a class="btn" href="#work">See the work</a></div>
     </div>
     <div class="floor" aria-hidden="true"><div class="plane"><div class="run">${tiles}${tiles}</div></div></div>
@@ -50,7 +50,7 @@ export default function home({ r, by, img, esc, total, WA }) {
     <ul>
       ${names.map(s => { const p = by(s); return `<li><a href="${p.page ? `${r}work/${s}/` : p.url}"><span class="name">${esc(p.name)}</span><span class="kind">${esc(p.line.split('. ')[0].replace(/\.$/, ''))}</span>${img(r, s, 'home', '(min-width: 60rem) 26rem, 30vw', '')}</a></li>`; }).join('\n      ')}
     </ul>
-    <a class="btn" href="${r}work/">See all ${total}</a>
+    <a class="btn" href="${r}work/">See all websites</a>
   </section>
 
   <section class="offer" aria-labelledby="o">
