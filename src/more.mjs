@@ -78,7 +78,6 @@ aslpestcontrol.com.au | ASL Pest Control | Pest control
 atelierbathrooms.com.au | Atelier Bathrooms | Bathroom renovations
 australianhostingsolutions.com.au | Australian Hosting Solutions | Web hosting
 aviradental.com.au | Avira Dental | Dental clinic
-baysidevets.com.au | Bayside Vets | Vet clinics
 belmoremedical.com.au | Belmore Medical | Medical centre
 brisbanelasercuttingservices.com.au | Brisbane Laser Cutting | Metal work
 cranebrooksecurity.com.au | Cranebrook Security | Security systems

@@ -12,7 +12,7 @@ export const stages = [
   ['sync-health', 'sand', 'A medical centre with every service in one calm place.'],
 ];
 
-const names = ['house-of-perfumes', 'padel-kult', 'football-kult', 'zl-entertainment', 'hero-plumbing', 'sammys-catering', 'mr-flow-plumbing', 'rateseeker', 'benefit-allied-health', 'clarence-house', 'awan-buyers-agency', 'betterkabugao'];
+const names = ['sammys-catering', 'house-of-perfumes', 'padel-kult', 'football-kult', 'zl-entertainment', 'hero-plumbing', 'mr-flow-plumbing', 'rateseeker', 'benefit-allied-health', 'clarence-house', 'awan-buyers-agency', 'betterkabugao'];
 
 export default function home({ r, by, img, esc, WA }) {
   const words = s => s.split(' ').map(w => `<span>${w}</span>`).join(' ');

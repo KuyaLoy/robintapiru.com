@@ -142,13 +142,20 @@ ${groups.map((g, i) => { const l = projects.filter(p => p.group === g.id), shot 
 // ---------- One page per main project, in the client's colour
 const TONES = { 'spa-dental': 'gold', 'zl-entertainment': 'bronze', 'sync-health': 'sand', 'ufc-gym-australia': 'red', rateseeker: 'forest', 'benefit-allied-health': 'rose', 'hero-plumbing': 'blue', 'awan-buyers-agency': 'copper', 'mr-flow-plumbing': 'green', 'melton-plumbing': 'comic', 'test-tag-shop': 'steel', 'sps-plumbers': 'teal', 'sammys-catering': 'wine', betterkabugao: 'navy', 'pure-reformer': 'mocha' };
 const own = projects.filter(p => p.page);
+// Search and share text: the name, then as many whole sentences of the project text (or its shorter brief) as fit in 155 characters.
+const describe = p => {
+  let out = `${p.name}:`;
+  for (const s of (p.brief ?? p.text).split(/(?<=\.) /)) { if (out.length + 1 + s.length > 155) break; out += ` ${s}`; }
+  if (!out.endsWith('.')) throw new Error(`The first sentence of "${p.slug}" is too long for a description`);
+  return out;
+};
 own.forEach((p, i) => {
   const also = p.also && by(p.also);
   const next = own[(i + 1) % own.length], shows = p.shows ?? 'the home page', tone = TONES[p.slug];
   if (!tone) throw new Error(`No colour for "${p.slug}": add it to TONES`);
   page({
     url: `work/${p.slug}/`, active: 'work', tone,
-    title: `${p.name}: ${p.seo} | Robin Tapiru`, desc: `${p.name}. ${p.line} ${p.part}. See the screenshots and what Robin Tapiru built.`,
+    title: `${p.name}: ${p.seo} | Robin Tapiru`, desc: describe(p),
     main: r => `
   <article>
     <div class="case">
@@ -204,7 +211,7 @@ page({
     <div>
       <p>I’m Robin Tapiru, from Apayao in the Philippines. I studied computer programming, and worked on websites and business software there before I moved.</p>
       <p>Today I work mostly in WordPress and Next.js. I build custom themes, without a page builder, so the site matches the design and stays light.</p>
-      <p>I’ve used AI tools every day since I joined AIIMS. Today that’s Claude, Codex, Antigravity and Muse. They make me faster, and I still review and test the work myself, so the quality stays the same. My projects have doubled over the past few years.</p>
+      <p>I’ve used AI tools every day since I joined AIIMS, a digital marketing agency, in 2024. Today that’s Claude, Codex, Antigravity and Muse. They make me faster, and I still review and test the work myself, so the quality stays the same. My projects have doubled over the past few years.</p>
       <p>I care about what happens after launch too: the forms that have to arrive, the old links that have to keep working, and the person who has to change a photo on a Sunday.</p>
     </div>
   </section>

@@ -68,7 +68,7 @@ export const projects = [
   { slug: 'pure-reformer', name: 'Pure Reformer', group: 'websites', page: true, also: 'pure-reformer-offer', url: 'https://purereformer.com.au/', seo: 'Pilates studio website and landing page',
     title: 'Pilates studios, one website and one offer page', line: 'Reformer Pilates studios in Sydney. WordPress.', part: 'WordPress website build, and the landing page', built: 'WordPress for the website, PHP and Tailwind CSS for the landing page',
     text: 'Reformer Pilates at any hour, in studios across Sydney. The website covers the studios, classes and memberships. The landing page sells one offer.',
-    did: ['Built the landing page from the Figma design, for phone and desktop.', 'Listed the three studios on it, each with its address.', 'Added answers to common questions that open and close.', 'Kept its motion light, and off for visitors who ask for less.'] },
+    did: ['Built the website in WordPress, with the studios, classes and memberships.', 'Built the landing page from the Figma design, for phone and desktop.', 'Listed the three studios on the landing page, each with its address.', 'Added answers to common questions on the landing page, which open and close.', 'Kept the landing page’s motion light, and off for visitors who ask for less.'] },
   { slug: 'plumbing-bros', name: 'Plumbing Bros', group: 'websites', url: 'https://plumbingbros.com.au/', line: 'Plumbing across Australia. Custom WordPress site.' },
   { slug: 'king-and-sons', name: 'King and Sons Plumbing', group: 'websites', url: 'https://kingandsonsplumbing.com.au/', line: 'Plumbers in Melbourne. Custom WordPress site for the new brand.' },
   { slug: 'hycool-aircon', name: 'Hycool Air and Electrical', group: 'websites', url: 'https://hycoolairconelectrical.com.au/', line: 'Air conditioning in Sydney. Custom WordPress site.' },
@@ -99,7 +99,7 @@ export const projects = [
   { slug: 'spa-webinar', name: 'Spa Dental webinar', group: 'landing', wide: true, url: 'https://www.spadentalsydneycbd.com.au/dental-implant-webinar-sydney/', line: 'Sign-up page for a dental implant webinar.' },
   { slug: 'arqtic', name: 'Arqtic Flow', group: 'landing', wide: true, url: 'https://www.arqticflow.com.au/', line: 'Section 73 water contractor in Sydney.' },
 
-  { slug: 'sammys-catering', name: 'Sammy’s Catering', group: 'updates', page: true, shows: 'the menu page', inner: 'a product page, with fillings and sizes to choose', url: 'https://sammyscatering.co/', year: 'October 2026', seo: 'Shopify catering menu and ordering pages',
+  { slug: 'sammys-catering', name: 'Sammy’s Catering', group: 'updates', page: true, shows: 'the menu page', inner: 'a product page, with fillings and sizes to choose', url: 'https://sammyscatering.co/', seo: 'Shopify catering menu and ordering pages', brief: 'Platters, mezza and charcoal meats, delivered across Sydney. I built the part where people choose their food.',
     title: 'A catering menu you can order from', line: 'Catering in Sydney. Shopify menu and product pages.', part: 'The online ordering side: menu, collection and product pages', built: 'Shopify',
     text: 'Platters, mezza and charcoal meats, delivered across Sydney. The shop was already running. I built the part where people choose their food.',
     did: ['Built the menu page, with every type of food as a button at the top.', 'Grouped the food into collections, from platters and mezza boxes to halal.', 'Moved 156 products onto new product pages in the brand’s own look.', 'Improved all 198 food photos, with every original kept safe.'] },
@@ -118,13 +118,13 @@ export const projects = [
 ];
 
 export const jobs = [
-  { when: '2024 to now', role: 'Senior Website Developer', at: 'AIIMS', text: 'I build client sites in WordPress and Next.js, turn finished designs into working pages, and take them live. I joined in December 2024 as Website Developer, promoted to senior in August 2025.' },
+  { when: '2024 to now', role: 'Senior Website Developer', at: 'AIIMS, Dubai', text: 'I build client sites in WordPress and Next.js, turn finished designs into working pages, and take them live. I joined in December 2024 as Website Developer and was promoted to senior in August 2025.' },
   { when: '2022 to now', role: 'Freelance UI Developer', at: 'Remote, alongside my full-time work', text: 'I turn Figma and Adobe XD designs into WordPress, Webflow or hand-coded sites, then look after speed, search and updates.' },
   { when: '2022 to 2024', role: 'Frontend Developer', at: 'TNC Group, Dubai', text: 'Built NFT art websites and email templates for the group and its clients, with brands such as Plastichero, Terran and Lady Ape Club. Worked in React, HTML, CSS and JavaScript with designers and back-end developers, and wrote the requirement documents and guides.' },
   { when: '2021 to 2022', role: 'WordPress Designer and IT Support', at: 'GTC Global Trade Capital, Dubai', text: 'Built the company website in WordPress from scratch, and landing pages that sent ad leads straight to Monday.com. Set up the help desk, live chat, call centre and company email.' },
   { when: '2019 to 2021', role: 'Frontend Developer', at: 'DIO Software Solutions, Dubai', text: 'Designed, coded and tested the front end of internal web apps, used only inside the company.' },
   { when: '2017 to 2019', role: 'Junior OutSystems Developer', at: 'Direct Sourcing Solutions, Philippines', text: 'Designed, built and tested business software for internal and external clients, from first prototype to release.' },
-  { when: '2016 to 2018', role: 'First web jobs', at: 'Philippines', text: 'Internship at Servo IT Solutions, web developer at PCDM IT Solution, then freelance web design for Web Contempo.' },
+  { when: '2016 to 2018', role: 'Internship and first web jobs', at: 'Philippines', text: 'Internship at Servo IT Solutions, web developer at PCDM IT Solution, then freelance web design for Web Contempo.' },
 ];
 
 export const skills = [
