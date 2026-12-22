@@ -12,6 +12,7 @@
   --green-bg: oklch(84% 0.170 140); --green-fg: oklch(25% 0.070 150);
   --cobalt-bg: oklch(47% 0.220 262); --cobalt-fg: oklch(94% 0.180 118);
   --rust-bg: oklch(43% 0.125 36); --rust-fg: oklch(95% 0.030 80);
+  --mocha-bg: oklch(35% 0.022 42); --mocha-fg: oklch(86% 0.065 84);
   --bronze-bg: oklch(31% 0.045 78); --bronze-fg: oklch(91% 0.060 90);
   --forest-bg: oklch(32% 0.055 145); --forest-fg: oklch(87% 0.190 116);
   --rose-bg: oklch(85% 0.045 38); --rose-fg: oklch(31% 0.075 22);
@@ -70,6 +71,7 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 .gold { --bg: var(--gold-bg); --fg: var(--gold-fg); } .red { --bg: var(--red-bg); --fg: var(--red-fg); } .sand { --bg: var(--sand-bg); --fg: var(--sand-fg); }
 .blue { --bg: var(--blue-bg); --fg: var(--blue-fg); } .orange { --bg: var(--orange-bg); --fg: var(--orange-fg); } .green { --bg: var(--green-bg); --fg: var(--green-fg); }
 .cobalt { --bg: var(--cobalt-bg); --fg: var(--cobalt-fg); } .rust { --bg: var(--rust-bg); --fg: var(--rust-fg); }
+.mocha { --bg: var(--mocha-bg); --fg: var(--mocha-fg); }
 .bronze { --bg: var(--bronze-bg); --fg: var(--bronze-fg); } .forest { --bg: var(--forest-bg); --fg: var(--forest-fg); } .rose { --bg: var(--rose-bg); --fg: var(--rose-fg); }
 .copper { --bg: var(--copper-bg); --fg: var(--copper-fg); } .comic { --bg: var(--comic-bg); --fg: var(--comic-fg); } .steel { --bg: var(--steel-bg); --fg: var(--steel-fg); }
 .teal { --bg: var(--teal-bg); --fg: var(--teal-fg); } .wine { --bg: var(--wine-bg); --fg: var(--wine-fg); } .navy { --bg: var(--navy-bg); --fg: var(--navy-fg); }

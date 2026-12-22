@@ -81,6 +81,7 @@ export const projects = [
   { slug: 'hycool-electrical', name: 'Hycool Electrical', group: 'landing', url: 'https://hycoolelectrical.com.au/', line: 'Page for Sydney electricians, with a light and a dark mode. PHP and Tailwind CSS.' },
   { slug: 'jc-care', name: 'JC Care', group: 'landing', line: 'Behavioural therapy page, made for an ad campaign only, so there is no link here.' },
   { slug: 'ufc-offer', name: 'UFC Gym: $4 for 4 weeks', group: 'landing', wide: true, url: 'https://ufcgym.sydney/', line: 'Membership offer page. I built it from the Figma design, in PHP and Tailwind CSS.' },
+  { slug: 'pure-reformer-offer', name: 'Pure Reformer: 6 weeks for $6', group: 'landing', wide: true, url: 'https://purereformer.sydney/', line: 'Pilates offer page. I built it from the Figma design, in PHP and Tailwind CSS.' },
   { slug: 'atelier', name: 'Atelier Interiors', group: 'landing', wide: true, url: 'https://atelierinterior.com.au/', line: 'Commercial fitouts and shopfitting.' },
   { slug: 'sdegroup', name: 'Sydney’s Deceased Estate Group', group: 'landing', wide: true, url: 'https://sdegroup.com.au/', line: 'Estate clearance for families.' },
   { slug: 'nexus', name: 'Nexus Psychology Services', group: 'landing', wide: true, url: 'https://nexuspsychologyservices.com.au/', line: 'Psychological assessments for legal cases.' },
@@ -102,6 +103,10 @@ export const projects = [
   { slug: 'plumb-professor', name: 'Plumb Professor', group: 'updates', url: 'https://plumbprofessor.com.au/', line: 'WordPress. I rebuilt the home page.' },
   { slug: 'vic-leak-detection', name: 'Vic Leak Detection', group: 'updates', url: 'https://www.vicleakdetection.com.au/residential/', line: 'WordPress. Four service pages: water, gas, homes and businesses.' },
 
+  { slug: 'pure-reformer', name: 'Pure Reformer', group: 'mixed', page: true, also: 'pure-reformer-offer', url: 'https://purereformer.com.au/', seo: 'Pilates studio website and landing page',
+    title: 'Pilates studios, one website and one offer page', line: 'Reformer Pilates studios in Sydney. WordPress.', part: 'Website I worked on, and a landing page I built', built: 'WordPress for the website, PHP and Tailwind CSS for the landing page',
+    text: 'Reformer Pilates at any hour, in studios across Sydney. The website covers the studios, classes and memberships. The landing page sells one offer.',
+    did: ['Built the landing page from the Figma design, for phone and desktop.', 'Listed the three studios on it, each with its address.', 'Added answers to common questions that open and close.', 'Kept its motion light, and off for visitors who ask for less.'] },
   ...more,
 
   { slug: 'betterkabugao', name: 'BetterKabugao', group: 'own', page: true, inner: 'the map of all 21 barangays', url: 'https://betterkabugao.org/', seo: 'public information site for a town',

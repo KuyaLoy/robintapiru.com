@@ -23,7 +23,6 @@ anytimefinance.com.au | Anytime Finance | Finance broker. | anytime-finance
 brocfinance.com.au | Broc Finance | Business and commercial finance. | broc-finance
 strataunited.com.au | Strata United | Strata management in Sydney. | strata-united
 thetlcdentist.com.au | The TLC Dentist | Dental practice in Sydney. | tlc-dentist
-purereformer.sydney | Pure Reformer | Reformer Pilates offer page. | pure-reformer
 hortculture.com.au | Hort Culture | Garden care in Sydney. | hort-culture
 mhwindowtinting.com.au | MH Window Tinting | Car and window tinting. | mh-window-tinting
 twoconnect.com.au | Twoconnect | Offshore teams for businesses. | twoconnect

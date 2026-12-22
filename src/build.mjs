@@ -139,7 +139,7 @@ ${groups.map((g, i) => { const l = projects.filter(p => p.group === g.id), shot 
 });
 
 // ---------- One page per main project, in the client's colour
-const TONES = { 'spa-dental': 'gold', 'zl-entertainment': 'bronze', 'sync-health': 'sand', 'ufc-gym-australia': 'red', rateseeker: 'forest', 'benefit-allied-health': 'rose', 'hero-plumbing': 'blue', 'awan-buyers-agency': 'copper', 'mr-flow-plumbing': 'green', 'melton-plumbing': 'comic', 'test-tag-shop': 'steel', 'sps-plumbers': 'teal', 'sammys-catering': 'wine', betterkabugao: 'navy' };
+const TONES = { 'spa-dental': 'gold', 'zl-entertainment': 'bronze', 'sync-health': 'sand', 'ufc-gym-australia': 'red', rateseeker: 'forest', 'benefit-allied-health': 'rose', 'hero-plumbing': 'blue', 'awan-buyers-agency': 'copper', 'mr-flow-plumbing': 'green', 'melton-plumbing': 'comic', 'test-tag-shop': 'steel', 'sps-plumbers': 'teal', 'sammys-catering': 'wine', betterkabugao: 'navy', 'pure-reformer': 'mocha' };
 const own = projects.filter(p => p.page);
 own.forEach((p, i) => {
   const also = p.also && by(p.also);
