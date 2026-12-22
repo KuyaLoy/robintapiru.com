@@ -54,12 +54,14 @@ export default function home({ r, by, img, esc, total, WA }) {
   </section>
 
   <section class="offer" aria-labelledby="o">
-    <h2 id="o">What I can build for you</h2>
+    <h2 id="o">What I can do for you</h2>
     <ul>
       <li><h3>Company websites</h3><p>In WordPress, with a dashboard your team can use.</p></li>
       <li><h3>Landing pages</h3><p>One page for one offer, season or campaign.</p></li>
       <li><h3>Online shops</h3><p>Shopify or WooCommerce: menus, product pages and filters.</p></li>
       <li><h3>Next.js sites</h3><p>For when speed and motion matter most.</p></li>
+      <li><h3>AI-built sites, fixed</h3><p>Made it with AI and got stuck? I find what’s broken, fix it and get it ready to launch.</p></li>
+      <li><h3>Consulting</h3><p>Advice on your site, your code or your AI workflow, before you spend more on it.</p></li>
     </ul>
     <ol>
       <li><h3>Tell me the goal</h3><p>What it’s for, who it’s for, and sites you like.</p></li>
