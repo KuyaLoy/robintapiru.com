@@ -7,7 +7,7 @@
 import { more } from './more.mjs';
 
 export const groups = [
-  { id: 'gulf', title: 'UAE and the Gulf', lead: 'Sites I’ve built or worked on for clients in Dubai, the rest of the UAE and the GCC.' },
+  { id: 'gulf', title: 'UAE and the Gulf', lead: 'Agency projects I’ve built or worked on, for clients in Dubai, the rest of the UAE and the GCC.' },
   { id: 'websites', title: 'Websites', lead: 'Agency projects, and I’m the developer. The design team draws them, I build them. Open a project to see my exact part.' },
   { id: 'landing', title: 'Landing pages', lead: 'Agency pages too, with me as the developer. Most visitors open them on a phone, so the first six are shown on one.', shot: 'phone' },
   { id: 'updates', title: 'Updates and support', lead: 'These sites were already running. I added or rebuilt the pages you see here.' },
@@ -77,7 +77,7 @@ export const projects = [
   { slug: 'enviro-surface', name: 'Enviro Surface Solutions', group: 'websites', url: 'https://www.envirosurfacesolutions.com.au/', line: 'Artificial grass and soft surfaces. Rebuilt from ASP.NET in WordPress.' },
 
   { slug: 'ambassador', name: 'Ambassador Institute', group: 'gulf', url: 'https://ambassadorinstitute.ae/', line: 'English courses in Dubai. I built this landing page, with WhatsApp enquiries.', part: 'I built the landing page' },
-  { slug: 'passant-aldeeb', name: 'Passant Aldeeb', group: 'gulf', url: 'https://www.passant-aldeeb.com/', line: 'Brand strategist for companies in the Gulf. Landing page.', part: 'Landing page development' },
+  { slug: 'passant-aldeeb', name: 'Passant Aldeeb', group: 'gulf', url: 'https://www.passant-aldeeb.com/', line: 'Brand strategist for companies in the Gulf. I built this landing page.', part: 'I built the landing page' },
   { slug: 'nurtured', name: 'Nurtured Education & Care', group: 'landing', url: 'https://nurturededucationandcare.com.au/enrol-today/', line: 'Enrolment page for a childcare centre.' },
   { slug: 'ibh-painting', name: 'IBH Painting', group: 'landing', url: 'https://ibhpainting.com.au/', line: 'Painters in Sydney, with the quote form up front.' },
   { slug: 'plumbsaver', name: 'Plumbsaver', group: 'landing', url: 'https://plumbsaver.com.au/', line: 'Waitlist page for a trade app. Built in WordPress from the finished design.' },

@@ -6,7 +6,7 @@ const floor = ['gebal-group', 'zl-entertainment', 'ambassador', 'ufc-gym-austral
 export const stages = [
   ['ambassador', 'orange', 'An English school in Dubai. One page that leads to WhatsApp.'],
   ['passant-aldeeb', 'cobalt', 'A brand strategist for companies in the Gulf. One page, one free session to book.'],
-  ['gebal-group', 'rust', 'Playgrounds, parks and outdoor spaces across the GCC.', 'WordPress site I’ve worked on'],
+  ['gebal-group', 'rust', 'Playgrounds, parks and outdoor spaces across the GCC.', 'WordPress website build'],
   ['spa-dental', 'gold', 'A dental clinic in Sydney, shown like a gallery.'],
   ['ufc-gym-australia', 'red', 'Five gyms, each with its own site, and one page to find yours.'],
   ['sync-health', 'sand', 'A medical centre with every service in one calm place.'],

@@ -6,7 +6,7 @@ const read = (group, s) => s.trim().split('\n').map(l => { const [h, name, line,
 
 export const more = [
 ...read('gulf', `
-gebalgroup.com | Gebal Group | Playgrounds and outdoor spaces across the GCC. WordPress. | gebal-group
+gebalgroup.com | Gebal Group | Playgrounds and outdoor spaces across the GCC. My build, in WordPress. | gebal-group
 houseofperfumes.com | House of Perfumes | Perfume shop in the UAE. Shopify. | house-of-perfumes
 padelkultstore.com | Padel Kult | Padel shop in Dubai. Shopify. | padel-kult
 footballkult.com | Football Kult | Football shirt shop in Dubai. Edits. | football-kult
