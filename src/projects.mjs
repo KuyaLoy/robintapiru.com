@@ -65,6 +65,10 @@ export const projects = [
     title: 'Hundreds of pages, moved in one go', line: 'Plumbing specialists. PHP to WordPress.', part: 'Turned the old PHP site into WordPress', built: 'WordPress, ACF PRO, Contact Form 7, Bootstrap',
     text: 'A large site of separate PHP files became one WordPress site that looks the same to visitors and is far easier to run.',
     did: ['Moved a 740-page website into WordPress and kept its familiar look.', 'Built one shared template behind 665 local area pages.', 'Made a tool that adds many new service areas from one simple list.', 'Rebuilt the call-back form, so customers can attach photos or documents.'] },
+  { slug: 'pure-reformer', name: 'Pure Reformer', group: 'websites', page: true, also: 'pure-reformer-offer', url: 'https://purereformer.com.au/', seo: 'Pilates studio website and landing page',
+    title: 'Pilates studios, one website and one offer page', line: 'Reformer Pilates studios in Sydney. WordPress.', part: 'WordPress website build, and the landing page', built: 'WordPress for the website, PHP and Tailwind CSS for the landing page',
+    text: 'Reformer Pilates at any hour, in studios across Sydney. The website covers the studios, classes and memberships. The landing page sells one offer.',
+    did: ['Built the landing page from the Figma design, for phone and desktop.', 'Listed the three studios on it, each with its address.', 'Added answers to common questions that open and close.', 'Kept its motion light, and off for visitors who ask for less.'] },
   { slug: 'plumbing-bros', name: 'Plumbing Bros', group: 'websites', url: 'https://plumbingbros.com.au/', line: 'Plumbing across Australia. Custom WordPress site.' },
   { slug: 'king-and-sons', name: 'King and Sons Plumbing', group: 'websites', url: 'https://kingandsonsplumbing.com.au/', line: 'Plumbers in Melbourne. Custom WordPress site for the new brand.' },
   { slug: 'hycool-aircon', name: 'Hycool Air and Electrical', group: 'websites', url: 'https://hycoolairconelectrical.com.au/', line: 'Air conditioning in Sydney. Custom WordPress site.' },
@@ -103,10 +107,6 @@ export const projects = [
   { slug: 'plumb-professor', name: 'Plumb Professor', group: 'updates', url: 'https://plumbprofessor.com.au/', line: 'WordPress. I rebuilt the home page.' },
   { slug: 'vic-leak-detection', name: 'Vic Leak Detection', group: 'updates', url: 'https://www.vicleakdetection.com.au/residential/', line: 'WordPress. Four service pages: water, gas, homes and businesses.' },
 
-  { slug: 'pure-reformer', name: 'Pure Reformer', group: 'mixed', page: true, also: 'pure-reformer-offer', url: 'https://purereformer.com.au/', seo: 'Pilates studio website and landing page',
-    title: 'Pilates studios, one website and one offer page', line: 'Reformer Pilates studios in Sydney. WordPress.', part: 'Website I worked on, and a landing page I built', built: 'WordPress for the website, PHP and Tailwind CSS for the landing page',
-    text: 'Reformer Pilates at any hour, in studios across Sydney. The website covers the studios, classes and memberships. The landing page sells one offer.',
-    did: ['Built the landing page from the Figma design, for phone and desktop.', 'Listed the three studios on it, each with its address.', 'Added answers to common questions that open and close.', 'Kept its motion light, and off for visitors who ask for less.'] },
   ...more,
 
   { slug: 'betterkabugao', name: 'BetterKabugao', group: 'own', page: true, inner: 'the map of all 21 barangays', url: 'https://betterkabugao.org/', seo: 'public information site for a town',
