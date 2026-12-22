@@ -137,6 +137,24 @@ export const skills = [
 
 export const award = { name: 'Craft of Code: Excellence in Web Development 2026', from: 'AIIMS Dubai, given at the year-end party in December 2026.' };
 
+// Agency awards for sites Robin worked on: never write that he won them. name, category, winner page, own project page (optional)
+export const wins = [
+  ['Rateseeker', 'Financial Services', 'rateseeker', 'rateseeker'],
+  ['Hycool Air and Electrical', 'Local Services', 'hycool-air-conditioning'],
+  ['Clarence House', 'Events', 'clarence-house'],
+  ['Nurtured Education & Care', 'Education', 'nurtured-education-care'],
+  ['Mr Grout', 'Local Services', 'mr-grout'],
+  ['Solar Battery Group', 'Digital Experience', 'solar-battery-group'],
+];
+
+// Public videos on the AIIMS Changemakers channel. title, when, YouTube id, picture (public/img/video-<name>.webp)
+export const videos = [
+  ['AI Isn’t Replacing Developers', 'June 2026', '72Pgn5q7hqo', 'ai-developers'],
+  ['Your Website Is a Conversation', 'March 2026', 'D7zR04loH7o', 'conversation'],
+  ['Strategic Meeting', 'Team video, August 2025', 'xQJA4MuG26k', 'strategic-meeting'],
+  ['Simple Yet Powerful Website', 'May 2025', '65UuZC2tJAc', 'simple-website'],
+];
+
 export const quote = { text: 'I wholeheartedly recommend Robin Tapiru for any frontend development role.', by: 'Assistant HR Officer, TNC Group, in a recommendation on LinkedIn, May 2024' };
 
 export const study = [

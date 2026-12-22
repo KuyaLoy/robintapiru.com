@@ -2,7 +2,7 @@
 // To add a site: one entry in src/projects.mjs, its screenshots through src/images.py, then run this again.
 import fs from 'node:fs'; import path from 'node:path';
 import homePage from './home.mjs';
-import { groups, projects, jobs, skills, award, quote, study } from './projects.mjs';
+import { groups, projects, jobs, skills, award, wins, videos, quote, study } from './projects.mjs';
 
 const SITE = 'https://kuyaloy.github.io/robintapiru.com/'; // on a custom domain: change this one line
 const BASE = new URL(SITE).pathname;
@@ -208,9 +208,25 @@ page({
     </div>
   </section>
 
-  <section class="praise" aria-label="Recommendation and award">
+  <section class="praise" aria-label="Recommendation">
     <figure><blockquote>“${esc(quote.text)}”</blockquote><figcaption>${esc(quote.by)}</figcaption></figure>
-    <p><strong>${esc(award.name)}.</strong> ${esc(award.from)}</p>
+  </section>
+
+  <section class="awards" aria-labelledby="award-title">
+    <h2 id="award-title">${esc(award.name)}</h2>
+    <p>${esc(award.from)}</p>
+    <h3>Award-winning sites I’ve worked on</h3>
+    <p>Web Excellence Awards 2026, won by AIIMS.</p>
+    <ul class="names wins">
+      ${wins.map(([n, cat, win, own]) => `<li><strong>${own ? `<a href="${r}work/${own}/">${esc(n)}</a>` : esc(n)}</strong><span>${esc(cat)}</span><a href="https://we-awards.com/winner/${win}/" aria-label="See the award for ${esc(n)}">See the award</a></li>`).join('\n      ')}
+    </ul>
+  </section>
+
+  <section class="group white" aria-labelledby="videos-title">
+    <div class="group-head"><h2 id="videos-title">On camera</h2><p>Short videos I’ve made with AIIMS Changemakers. I also use AI tools for video editing.</p></div>
+    <ul class="cards films">
+      ${videos.map(([t, when, id, pic]) => `<li><a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener"><span class="pic"><img loading="lazy" src="${r}img/video-${pic}.webp" width="400" height="711" alt=""></span><h3>${esc(t)}</h3><p>${esc(when)}</p><p class="watch">Watch on YouTube (new tab)</p></a></li>`).join('\n      ')}
+    </ul>
   </section>
 
   <section class="rows" aria-labelledby="jobs-title">
