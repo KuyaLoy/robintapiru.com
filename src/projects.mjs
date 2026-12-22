@@ -122,7 +122,7 @@ export const jobs = [
   { when: '2022 to now', role: 'Freelance UI Developer', at: 'Remote, alongside my full-time work', text: 'I turn Figma and Adobe XD designs into WordPress, Webflow or hand-coded sites, then look after speed, search and updates.' },
   { when: '2022 to 2024', role: 'Frontend Developer', at: 'TNC Group, Dubai', text: 'Built NFT art websites and email templates for the group and its clients, with brands such as Plastichero, Terran and Lady Ape Club. Worked in React, HTML, CSS and JavaScript with designers and back-end developers, and wrote the requirement documents and guides.' },
   { when: '2021 to 2022', role: 'WordPress Designer and IT Support', at: 'GTC Global Trade Capital, Dubai', text: 'Built the company website in WordPress from scratch, and landing pages that sent ad leads straight to Monday.com. Set up the help desk, live chat, call centre and company email.' },
-  { when: '2019 to 2021', role: 'Frontend Developer', at: 'DIO Software Solutions, Dubai', text: 'Turned Photoshop and Adobe XD designs into responsive websites, tested them across browsers and kept client sites up to date.' },
+  { when: '2019 to 2021', role: 'Frontend Developer', at: 'DIO Software Solutions, Dubai', text: 'Designed, coded and tested the front end of software for the company’s own use.' },
   { when: '2017 to 2019', role: 'Junior OutSystems Developer', at: 'Direct Sourcing Solutions, Philippines', text: 'Designed, built and tested business software for internal and external clients, from first prototype to release.' },
   { when: '2016 to 2018', role: 'First web jobs', at: 'Philippines', text: 'Internship at Servo IT Solutions, web developer at PCDM IT Solution, then freelance web design for Web Contempo.' },
 ];
