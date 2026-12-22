@@ -191,10 +191,10 @@ own.forEach((p, i) => {
 page({
   url: 'about/', active: 'about',
   title: 'About Robin Tapiru, senior web developer in Dubai',
-  desc: 'Robin Tapiru has been a website developer since 2017 and has been working in Dubai since 2019. Jobs, skills, award, education and contact.',
+  desc: 'Robin Tapiru is a front-end engineer, in web development since 2017 and working in Dubai since 2019. AI-assisted work, jobs, skills and contact.',
   main: r => `
   <section class="head">
-    <h1>I’ve been a website developer since 2017.</h1>
+    <h1>I’m a front-end engineer, in web development since 2017.</h1>
     <p>I’ve been working in Dubai since 2019.</p>
   </section>
 
@@ -203,6 +203,7 @@ page({
     <div>
       <p>I’m Robin Tapiru, from Apayao in the Philippines. I studied computer programming, and worked on websites and business software there before I moved.</p>
       <p>Today I work mostly in WordPress and Next.js. I build custom themes, without a page builder, so the site matches the design and stays light.</p>
+      <p>I also work with AI tools now: Claude, Codex, Antigravity and Muse. They make me faster, and I still review and test the work myself, so the quality stays the same. My projects have doubled over the past few years.</p>
       <p>I care about what happens after launch too: the forms that have to arrive, the old links that have to keep working, and the person who has to change a photo on a Sunday.</p>
     </div>
   </section>

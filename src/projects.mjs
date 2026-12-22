@@ -132,6 +132,7 @@ export const skills = [
   ['Front end', 'HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Sass, Bootstrap, jQuery'],
   ['Back end', 'PHP, Node.js, Express, MySQL, MongoDB, Firebase, OutSystems'],
   ['Everyday tools', 'Git, GitHub, Figma, Adobe XD, Vite, Webpack, Monday.com, Zendesk'],
+  ['AI tools', 'Claude, Codex, Antigravity, Muse'],
 ];
 
 export const award = { name: 'Craft of Code: Excellence in Web Development 2026', from: 'AIIMS Dubai, given at the year-end party in December 2026.' };
