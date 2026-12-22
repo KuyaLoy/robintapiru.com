@@ -1,6 +1,4 @@
 node_modules/
-.next/
-.wrangler/
-.dev.vars
-/index.html
-next-env.d.ts
+.DS_Store
+Thumbs.db
+.env*

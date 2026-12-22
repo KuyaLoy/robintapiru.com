@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Robin Tapiru, portfolio
 
-## Getting Started
+Static site: plain HTML, CSS and a little JavaScript. A GitHub Actions workflow deploys the `public/` folder on every push to `main`:
+https://kuyaloy.github.io/robintapiru.com/
 
-First, run the development server:
+## Edit
+- Projects, jobs and skills: `src/projects.mjs`; the longer list of other sites: `src/more.mjs`
+- Home page: `src/home.mjs`; the other pages: `src/build.mjs`
+- Look: `public/css/site.css` (colours, type and spacing are the variables at the top)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Then write the pages again, with Node 20 or newer and nothing to install:
+
+```
+node src/build.mjs
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Commit `public/` too. The pages in it are built, so don't edit them by hand.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Add a project
+1. Take screenshots: `<slug>-home.png` and `<slug>-inner.png` at 1440 wide, `<slug>-phone.png` at 390 wide.
+2. `python src/images.py <folder with the screenshots>` (needs Pillow)
+3. Add one entry to `src/projects.mjs`. `page: true` gives it a page of its own; pick its colour in `TONES` in `src/build.mjs`.
+4. `node src/build.mjs`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Moving to a custom domain
+1. In `src/build.mjs`, change `SITE`, then build.
+2. Set the domain in the repo's Settings > Pages and add the DNS records GitHub shows.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Fonts: Archivo and Geist, both SIL Open Font License.
