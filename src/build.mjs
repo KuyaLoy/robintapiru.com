@@ -191,10 +191,10 @@ own.forEach((p, i) => {
 page({
   url: 'about/', active: 'about',
   title: 'About Robin Tapiru, senior web developer in Dubai',
-  desc: 'Robin Tapiru has built websites in Dubai since 2019. Jobs, skills, award, courses and education, and how to get in touch.',
+  desc: 'Robin Tapiru has been a web developer in Dubai since 2019. Jobs, skills, award, courses and education, and how to get in touch.',
   main: r => `
   <section class="head">
-    <h1>I’ve built websites in Dubai since 2019.</h1>
+    <h1>I’ve been a web developer in Dubai since 2019.</h1>
   </section>
 
   <section class="bio" aria-label="About me">
