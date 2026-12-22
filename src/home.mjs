@@ -71,6 +71,6 @@ export default function home({ r, by, img, esc, total, WA }) {
 
   <section class="me" aria-labelledby="m">
     <h2 id="m">You deal with me, from the first message to launch.</h2>
-    <div><p>I’m from Apayao in the Philippines and I’ve been a web developer in Dubai since 2019. In 2026 my agency gave me its Craft of Code award for web development.</p><a class="btn" href="${r}about/">More about me</a></div>
+    <div><p>I’m from Apayao in the Philippines. I’ve been a website developer since 2017, and I’ve been working in Dubai since 2019. In 2026 my agency gave me its Craft of Code award for web development.</p><a class="btn" href="${r}about/">More about me</a></div>
   </section>`;
 }
