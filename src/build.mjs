@@ -16,7 +16,7 @@ const host = url => { const u = new URL(url); return u.host.replace(/^www\./, ''
 const cap = s => s[0].toUpperCase() + s.slice(1);
 
 // Screenshot sizes. Everything uses the images.py sizes except the Spa Dental set, which was shot larger.
-const KINDS = { home: [720, 1440], inner: [720, 1440], phone: [240, 480] };
+const KINDS = { home: [720, 1440], inner: [720, 1440], phone: [240, 480], photo: [450, 900] };
 const SPECIAL = { 'spa-dental-home': [880, 1760], 'spa-dental-inner': [1000, 1600, 2624] };
 const file = (slug, kind) => `${slug}-${slug === 'spa-dental' && kind === 'inner' ? 'inside' : kind}`;
 function img(root, slug, kind, sizes, alt, attrs = 'loading="lazy"') {
@@ -213,8 +213,8 @@ page({
   </section>
 
   <section class="awards" aria-labelledby="award-title">
-    <h2 id="award-title">${esc(award.name)}</h2>
-    <p>${esc(award.from)}</p>
+    <div><h2 id="award-title">${esc(award.name)}</h2><p>${esc(award.from)}</p></div>
+    <figure>${img(r, 'award', 'photo', '(min-width: 60rem) 36vw, (min-width: 36rem) 32rem, 92vw', award.alt)}</figure>
   </section>
 
   <section class="group white" aria-labelledby="videos-title">

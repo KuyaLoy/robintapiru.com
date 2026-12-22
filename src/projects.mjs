@@ -135,7 +135,7 @@ export const skills = [
   ['AI tools', 'Claude, Codex, Antigravity, Muse'],
 ];
 
-export const award = { name: 'Craft of Code: Excellence in Web Development 2026', from: 'AIIMS Dubai, given at the year-end party in December 2026.' };
+export const award = { name: 'Craft of Code: Excellence in Web Development 2026', from: 'AIIMS Dubai, given at the year-end party in December 2026.', alt: 'Robin Tapiru holding the Craft of Code award, a glass trophy with the name Robin Tapiru engraved on it.' };
 
 // Public videos on the AIIMS Changemakers channel. Newest first. title, when, link (Instagram or YouTube), picture (public/img/video-<name>.webp)
 export const videos = [
