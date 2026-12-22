@@ -21,7 +21,7 @@ export default function home({ r, by, img, esc, WA }) {
   <section class="hero" aria-labelledby="h">
     <h1 id="h">I build websites.</h1>
     <div class="intro">
-      <p>I’m Robin Tapiru, a senior web developer in Dubai. Over a hundred websites so far: built, redesigned or looked after.</p>
+      <p>I’m Robin Tapiru, a front-end engineer in Dubai. Over a hundred websites so far: built, redesigned or looked after.</p>
       <div class="acts"><a class="btn solid" href="${WA}">WhatsApp me</a><a class="btn" href="#work">See the work</a></div>
     </div>
     <div class="floor" aria-hidden="true"><div class="plane"><div class="run">${tiles}${tiles}</div></div></div>
@@ -73,6 +73,6 @@ export default function home({ r, by, img, esc, WA }) {
 
   <section class="me" aria-labelledby="m">
     <h2 id="m">You deal with me, from the first message to launch.</h2>
-    <div><p>I’m a front-end engineer from Apayao in the Philippines, in web development since 2017 and working in Dubai since 2019. I use AI tools to deliver faster, and I check the work myself. In 2026 my agency gave me its Craft of Code award for web development.</p><a class="btn" href="${r}about/">More about me</a></div>
+    <div><p>I’m from Apayao in the Philippines. I’ve worked on the web since 2017, and in Dubai since 2019. I use AI tools to deliver faster, and I check the work myself. In 2026 my agency gave me its Craft of Code award for web development.</p><a class="btn" href="${r}about/">More about me</a></div>
   </section>`;
 }

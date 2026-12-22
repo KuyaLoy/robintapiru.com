@@ -53,7 +53,7 @@ const contact = `
 
 const pages = [];
 // tone: the client's colour (a class in site.css). script: a file in public/js.
-function page({ url, title, desc, main, active, tone, ld, script }) {
+function page({ url, title, share = title, desc, main, active, tone, ld, script }) {
   const root = '../'.repeat(url.split('/').length - 1), here = SITE + url;
   pages.push(url);
   write(url + 'index.html', `<!doctype html>
@@ -65,13 +65,13 @@ function page({ url, title, desc, main, active, tone, ld, script }) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${here}">
 <meta property="og:type" content="website">
-<meta property="og:title" content="${esc(title)}">
+<meta property="og:title" content="${esc(share)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${here}">
 <meta property="og:image" content="${SITE}img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="I build websites. Robin Tapiru, web developer in Dubai.">
+<meta property="og:image:alt" content="I build websites. Robin Tapiru, front-end engineer in Dubai.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0c0f">
 <link rel="icon" href="${root}favicon.svg" type="image/svg+xml">
@@ -104,9 +104,10 @@ function card(root, p, shot, sizes) {
 // ---------- Home
 page({
   url: '', script: 'home.js',
-  title: 'Robin Tapiru, web developer in Dubai: WordPress, Next.js, landing pages',
-  desc: `Robin Tapiru is a senior web developer in Dubai. See over a hundred websites, built, redesigned or looked after in WordPress, Next.js and Shopify, and ask for a quote.`,
-  ld: { '@context': 'https://schema.org', '@type': 'Person', name: 'Robin Tapiru', jobTitle: 'Senior Website Developer', url: SITE, email: 'robintapiru0894@gmail.com', telephone: '+971565944497', address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' }, sameAs: ['https://github.com/KuyaLoy', 'https://www.linkedin.com/in/mynameisloloy/'] },
+  title: 'Robin Tapiru, web developer in Dubai: WordPress, Next.js, landing pages', // clients search for "web developer"; everywhere else the title is front-end engineer
+  share: 'Robin Tapiru, front-end engineer in Dubai: WordPress, Next.js, landing pages',
+  desc: 'Robin Tapiru is a front-end engineer in Dubai. See over a hundred websites, built, redesigned or looked after in WordPress, Next.js and Shopify, and ask for a quote.',
+  ld: { '@context': 'https://schema.org', '@type': 'Person', name: 'Robin Tapiru', jobTitle: 'Front-end Engineer', url: SITE, email: 'robintapiru0894@gmail.com', telephone: '+971565944497', address: { '@type': 'PostalAddress', addressLocality: 'Dubai', addressCountry: 'AE' }, sameAs: ['https://github.com/KuyaLoy', 'https://www.linkedin.com/in/mynameisloloy/'] },
   main: r => homePage({ r, by, img, esc, WA }),
 });
 
@@ -123,7 +124,7 @@ const names = l => l.length ? `
 page({
   url: 'work/', active: 'work',
   title: 'Work: websites, landing pages and shops | Robin Tapiru',
-  desc: 'Over a hundred websites, landing pages and shops that web developer Robin Tapiru built or worked on: clinics, gyms, caterers, trades and online shops.',
+  desc: 'Over a hundred websites, landing pages and shops that front-end engineer Robin Tapiru built or worked on: clinics, gyms, caterers, trades and online shops.',
   main: r => `
   <section class="head split">
     <h1 class="huge">Work</h1>
@@ -190,12 +191,12 @@ own.forEach((p, i) => {
 // ---------- About
 page({
   url: 'about/', active: 'about',
-  title: 'About Robin Tapiru, senior web developer in Dubai',
-  desc: 'Robin Tapiru is a front-end engineer, in web development since 2017 and working in Dubai since 2019. AI-assisted work, jobs, skills and contact.',
+  title: 'About Robin Tapiru, front-end engineer in Dubai',
+  desc: 'Robin Tapiru is a front-end engineer, working on the web since 2017 and in Dubai since 2019. AI-assisted work, jobs, skills and contact.',
   main: r => `
   <section class="head">
-    <h1>I’m a front-end engineer, in web development since 2017.</h1>
-    <p>I’ve been working in Dubai since 2019.</p>
+    <h1>I’m a <span>front-end</span> engineer.</h1>
+    <p>Working on the web since 2017, and in Dubai since 2019.</p>
   </section>
 
   <section class="bio" aria-label="About me">

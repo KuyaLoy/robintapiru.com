@@ -139,10 +139,10 @@ export const award = { name: 'Craft of Code: Excellence in Web Development 2026'
 
 // Public videos on the AIIMS Changemakers channel. Newest first. title, when, link (Instagram or YouTube), picture (public/img/video-<name>.webp)
 export const videos = [
+  ['Building the Backend of Plumbing Bros’ Website', 'December 2026', 'https://www.instagram.com/reel/DhJ_0d5nAii/', 'plumbing-bros'],
+  ['PHP2Shell: Is Your Website at Risk?', 'November 2026', 'https://www.instagram.com/reel/DgWf04aOa21/', 'php2shell'],
+  ['Why Your Website Needs to Be Conversion Focused', 'October 2026', 'https://www.youtube.com/watch?v=l7ObXRruelk', 'conversion'],
   ['AI Isn’t Replacing Developers', 'June 2026', 'https://www.youtube.com/watch?v=72Pgn5q7hqo', 'ai-developers'],
-  ['Your Website Is a Conversation', 'March 2026', 'https://www.youtube.com/watch?v=D7zR04loH7o', 'conversation'],
-  ['Strategic Meeting', 'Team video, August 2025', 'https://www.youtube.com/watch?v=xQJA4MuG26k', 'strategic-meeting'],
-  ['Simple Yet Powerful Website', 'May 2025', 'https://www.youtube.com/watch?v=65UuZC2tJAc', 'simple-website'],
 ];
 
 export const quote = { text: 'I wholeheartedly recommend Robin Tapiru for any frontend development role.', by: 'Assistant HR Officer, TNC Group, in a recommendation on LinkedIn, May 2024' };
